@@ -16,7 +16,7 @@ ZEN levels are usually accompanied by little symbols around TETR.IO. These symbo
 
 Once the maximum numeral has been attained, which is unlikely to happen as [the closest player](https://ch.tetr.io/u/blb) is still 490,605 levels off of that goal, it will loop for infinity.
 
-## Network icons
+### Network icons
 Depending on the active internet connection, several network icons may flash on the left side of the screen indicating various different active issues with the current connection. Here's a chart listing them all and their descriptions:
 
 <img width="610" height="207" src="https://cdn.discordapp.com/attachments/674421736162197515/903649798719176795/2021-10-09_02-48-21.png">

@@ -5,9 +5,9 @@ This section largely goes over some of the confusing aspects users run into whil
 Registered users can customize their ingame appearance through a variety of ways, both paid and unpaid. Here's some common missteps people fall in:
 
 ## Registration
-Welcome to TETR.IO! While you can play with a far less involved "anonymous" account,(see below for details) a fully registered account is your only ticket into the TETRA LEAGUE, saved 40 LINES and BLITZ records, access to a customizable profile card and userpage(such as profile pictures: refer to FAQ entry below), and more!
+<img align="right" width="369" height="450" src="https://cdn.discordapp.com/attachments/673303546564968566/897041837213224980/register.png">
 
-![](https://cdn.discordapp.com/attachments/673303546564968566/897041837213224980/register.png)
+Welcome to TETR.IO! While you can play with a far less involved "anonymous" account,(see below for details) a fully registered account is your only ticket into the TETRA LEAGUE, saved 40 LINES and BLITZ records, access to a customizable profile card and userpage(such as profile pictures: refer to FAQ entry below), and more!
 
 **To create a TETR.IO account**, first, navigate to https://tetr.io/. You will be greeted with the registration dialog immediately, provided you aren't already logged in(1). From here, 
 1. enter your chosen username(1.1) and click the JOIN button(1.2). 
@@ -18,9 +18,9 @@ Welcome to TETR.IO! While you can play with a far less involved "anonymous" acco
 Please note that you are only allowed one registered account as per the alt policy found at <https://tetr.io/about/rules/>! Choose your name wisely: future name changes are only available with the purchase of TETR.IO supporter.
 
 ### Logging Into Your Account
-Logging into your registered account is easy, if not slightly obscure. The registration form doubles as a login questionnaire, so, if you know your username and password, just follow these steps!
+<img align="right" width="369" height="332" src="https://cdn.discordapp.com/attachments/673303546564968566/897061029782102026/register.png"> <!-- this causes some really horrible rendering with the wiki editor's preview, but the preview seems to have like double the width, so i think it'll work as a live page -->
 
-![](https://cdn.discordapp.com/attachments/673303546564968566/897061029782102026/register.png)
+Logging into your registered account is easy, if not slightly obscure. The registration form doubles as a login questionnaire, so, if you know your username and password, just follow these steps!
 
 1. When prompted to "ENTER A USERNAME TO JOIN"(1), enter in your registered account's username(1.1) and choose JOIN(1.2).
 2. You'll see a section(2) asking for your password at this stage(2.1), enter that in and click LOGIN(2.2). That's it!
@@ -28,9 +28,9 @@ Logging into your registered account is easy, if not slightly obscure. The regis
 If you've forgotten your password, click I FORGOT(2.3). You'll be brought to an extra question asking you for the email tied to this account(3). Ensure you enter your email **exactly as you entered it while registering!** Case sensitivity doesn't matter, but do try a couple different emails before throwing in the "i musta not entered an email" hat!
 
 ### Anonymous Registration
-While impeded by several limitations, "anonymous" accounts are integral to TETR.IO's original concept of being "about as easy to join as a standard .IO game". They're also normally exempt from [the alt policy](https://tetr.io/about/rules/#ap), so you could have an secondary anonymous account as a registered user for controller play, for instance. All you need to make one is a *single* click on the JOIN button, if you don't mind having a non-descriptive username. Anonymous accounts *can* have customized usernames however, provided the username isn't already used by a registered account:
+<img align="right" width="369" height="320" src="https://cdn.discordapp.com/attachments/673303546564968566/897051673556582420/registeranon.png">
 
-![](https://cdn.discordapp.com/attachments/673303546564968566/897051673556582420/registeranon.png)
+While impeded by several limitations, "anonymous" accounts are integral to TETR.IO's original concept of being "about as easy to join as a standard .IO game". They're also normally exempt from [the alt policy](https://tetr.io/about/rules/#ap), so you could have an secondary anonymous account as a registered user for controller play, for instance. All you need to make one is a *single* click on the JOIN button, if you don't mind having a non-descriptive username. Anonymous accounts *can* have customized usernames however, provided the username isn't already used by a registered account:
 
 1. Simply enter a username(1.1) into the prompt you see while not logged into <https://tetr.io/>(1), then click JOIN(1.2).
 2. **If the username you chose is already in use,** you'll be prompted for whoever owns that account's password(2). Please proceed to back out of this login attempt(2.1).
@@ -49,11 +49,11 @@ Also see(from https://nsfwjs.com/):
 *(although do note if you decide to use the interactive checker included in this site, it may be several more revisions up-to-date compared to TETR.IO's checking)*
 
 ## Reporting a TETR.IO User
+<img align="right" width="335" height="114" src="https://cdn.discordapp.com/attachments/813901028394795078/894379053367304222/unknown.png">
+
 If you would like to report any TETR.IO user for breaking [the TETR.IO Community Rules](https://tetr.io/about/rules/), please use the ingame reporting systems instead of, say, public Discord channels!
 
 As a registered user, simply click on a suspicious, rude, or otherwise problematic user's username or usercard, or, type said user's username into the ingame TETRA CHANNEL's search bar, accessible by clicking the *third* menu option, to access their "profile card". Once this card is open, simply click this arrow, and then click this report icon to begin the guided process of including details. If you report while in a room, chat logs will be automatically included. 
-
-![](https://cdn.discordapp.com/attachments/813901028394795078/894379053367304222/unknown.png)
 
 # Custom Assets
 Looking to add your own backgrounds/skins to the game? Here's how to do it!
@@ -66,8 +66,9 @@ Looking to add your own backgrounds/skins to the game? Here's how to do it!
 ### Troubleshooting
 If your image is already hosted on the net*(Catbox included)*, and you have a *(nonfunctional ingame)* link to use with TETR.IO's ingame background option, consider debugging that link with [this interactive checker](https://you.have.fail/ed/at/tetrio/backgrounds/).
 If this site is showing that the link *should work*, please proceed to hard-reload the game with **CTRL+F5** *(yes, even on the desktop client)*. After this point, navigate into a SOLO 40 LINES match to confirm the background loading.
-
-![](https://files.catbox.moe/65j4a2.png)
+<p align="center">
+<img width="750" height="363" src="https://files.catbox.moe/65j4a2.png">
+</p>
 
 ## Custom Skins
 **Q:** Where do you get custom skins from?
@@ -93,13 +94,13 @@ song during the very start of gameplay. *Refer to [HURT RECORD's terms of servic
 Interested in listening to or downloading the soundtrack for personal use? There's [a YouTube mirror here](https://www.youtube.com/playlist?list=PLaFmyK0hSlVD_a98eL1BcGMOTblz8kQ0h) as well as [an up-to-date Google Sheets list here](https://docs.google.com/spreadsheets/d/1R_tpfLo_qUfNG2vQG3uqQ5fbjT01VefZVgB7RH2lOzM/edit), *both provided by EricICX.*
 
 ## Fonts
+<img align="right" width="578" height="567" src="https://cdn.discordapp.com/attachments/674421736162197515/914184675071770664/unknown.png">
+
 Here's a list of all of TETR.IO's fonts, as well as where you can download them and install them. Just right click these files in the File Explorer to do that.
 * HUN-din: https://tetr.io/res/font/hun2.ttf?v=9
 * ProFontWindows: https://tetr.io/res/font/pfw.ttf
 * Config: https://tetr.io/res/font/cr.ttf: 
 * Franklin Gothic already comes with Windows, though you're specifically looking for Franklin Gothic Medium
-
-![](https://cdn.discordapp.com/attachments/674421736162197515/914184675071770664/unknown.png)
 
 ## Sound Effects
 All of TETR.IO's sound effects are stored in a single "sound effect atlas" found [here](https://tetr.io/sfx/tetrio.ogg). There's an issue with this file though; all sound effects are split only by time and not by file names, so it's likely this file isn't the one you want. If you would like a copy of all of the TETR.IO sounds split up, *albeit with an ever so slightly lower quality,* please download [this `.zip` file](https://cdn.discordapp.com/attachments/673303546564968566/919778936475508776/tetrio-sound-effects.zip), sourced from [UniQMG](https://you.have.fail/ed/ "UniQMG's homepage")'s ["sound effects extractor"](https://gitlab.com/-/snippets/2032731).

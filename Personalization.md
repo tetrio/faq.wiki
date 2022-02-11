@@ -1,4 +1,3 @@
-# Personalization
 This section largely goes over some of the confusing aspects users run into while customizing their account or game visuals.
 
 # Profile Customization

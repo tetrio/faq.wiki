@@ -19,7 +19,7 @@ Once the maximum numeral has been attained, which is unlikely to happen as [the 
 ## Network icons
 Depending on the active internet connection, several network icons may flash on the left side of the screen indicating various different active issues with the current connection. Here's a chart listing them all and their descriptions:
 
-![](https://cdn.discordapp.com/attachments/674421736162197515/903649798719176795/2021-10-09_02-48-21.png)
+<img width="610" height="207" src="https://cdn.discordapp.com/attachments/674421736162197515/903649798719176795/2021-10-09_02-48-21.png">
 
 If you would like to permanently remove these symbols, you may do so by enabling "HIDE NETWORK WARNING ICONS" under "VIDEO & INTERFACE" in the "CONFIG".
 

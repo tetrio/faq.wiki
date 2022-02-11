@@ -94,7 +94,7 @@ song during the very start of gameplay. *Refer to [HURT RECORD's terms of servic
 Interested in listening to or downloading the soundtrack for personal use? There's [a YouTube mirror here](https://www.youtube.com/playlist?list=PLaFmyK0hSlVD_a98eL1BcGMOTblz8kQ0h) as well as [an up-to-date Google Sheets list here](https://docs.google.com/spreadsheets/d/1R_tpfLo_qUfNG2vQG3uqQ5fbjT01VefZVgB7RH2lOzM/edit), *both provided by EricICX.*
 
 ## Fonts
-<img align="right" width="578" height="567" src="https://cdn.discordapp.com/attachments/674421736162197515/914184675071770664/unknown.png">
+<img align="right" width="378" height="375" src="https://cdn.discordapp.com/attachments/674421736162197515/914184675071770664/unknown.png">
 
 Here's a list of all of TETR.IO's fonts, as well as where you can download them and install them. Just right click these files in the File Explorer to do that.
 * HUN-din: https://tetr.io/res/font/hun2.ttf?v=9

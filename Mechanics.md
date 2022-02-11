@@ -70,7 +70,10 @@ To execute a "hard drop without placing the piece", such as those extremely fast
 3. [SRS in general](https://tetris.wiki/Super_Rotation_System)
 * [The Hard Drop Wiki on SRS](https://harddrop.com/wiki/SRS)
 
-# ZS Spins
+## ZS Spins
+<img align="right" width="232" height="230" src="https://files.catbox.moe/cvoofj.gif">
+<img align="right" width="232" height="230" src="https://files.catbox.moe/yau2oj.gif">
+
 Z and S tucks can be confusing to new players, since they rely on impulsively developed rotation systems which carry somewhat unconventional definitions of symmetry; this system, known as SRS, is likely why you're failing to execute successful Z or S spins.
 
 **To execute a wall-less Z spin**, starting from the spawn position, press the **counter clockwise** rotation key, then soft drop and press the **counter clockwise** rotation key once more: (here's an easy way to remember this, assuming you have the default guideline controls: press the **"z"** key twice to **z** spin)
@@ -79,13 +82,10 @@ If there is any walls spanning across both sides, as shown in the second half of
 **To execute a wall-less S spin**, starting from the spawn position, press the **clockwise** rotation key, soft drop, and press the **clockwise** rotation key once again: (many new players default to *only* rotating clockwise, as the only feasible key to rotate is the up arrow key, next to all other movement keys. This is why S spins may appear "easier" to a new user.)
 Assuming two walls exists, such as the one shown in the second half of this gif, simply reverse the rotations and *press the opposite **counter clockwise** rotation key twice*, instead.
 
-![](https://files.catbox.moe/yau2oj.gif)
-
-![](https://files.catbox.moe/cvoofj.gif)
-
 # /set Command Usage
 The ingame `/set` command has plenty of valid use case scenarios, but at the end of the day, it still is what you make out of it. That said, here's a bunch of reference to make the most out of this command, without straining your hands typing a preset out manually!
-## Automatic Solutions:
+
+## Automatic Solutions
 First, we'll go over automated solutions, from least intrusive to most:
 * [Zudo](https://kagar.in/ "Zudo's homepage")'s [Autohost project](https://gitlab.com/Zudo/autohost/ "Source repository -- unrecommended for casual users") includes several commands for room presets. Please refer to this [ingame bot](https://ch.tetr.io/u/autohost)'s [documentation to get started](https://gitlab.com/Zudo/autohost/-/wikis/Get-Started). Once you have your room configured the way you like, use the command `!savepreset <name>`  to save it as a preset. You can then load the settings in the future with `!preset <name>`, or delete them with `!delpreset <name>`. There are a handful of built-in presets that you can view by simply running `!preset`.
 * [Zutatensuppe](https://github.com/Zutatensuppe "Zutatensuppe's Github profile")'s custom JavaScript bookmarklet: a quick how-to guide is included both [here](https://github.com/Zutatensuppe/tetrio-preset) and [here](https://www.reddit.com/r/Tetris/comments/r3o5w3/preset_tool_for_custom_multiplayer_room_settings/), alongside source code for the bookmarklet itself.

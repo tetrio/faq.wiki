@@ -57,16 +57,16 @@ Please feel free to **expand all** pages to the right, or take a look at this ex
         * [["Plonker"|Terminology#plonker]] (`plonk`)
         * [["Strider"|Terminology#strider]] (`strider`)
 * **[[Troubleshooting]]**
-    * [[Configuration|Troubleshooting#configuration]]
+    * *[[Configuration|Troubleshooting#configuration]]*
         * [[TETR.IO->Discord Account Linking|Troubleshooting#tetrio-discord-account-linking]] (`link`)
         * [[Controllers|Troubleshooting#controllers]] (`controller`)
-    * [[TETR.IO Desktop Specific Troubleshooting|Troubleshooting#tetrio-desktop-specific-troubleshooting]]
+    * *[[TETR.IO Desktop Specific Troubleshooting|Troubleshooting#tetrio-desktop-specific-troubleshooting]]*
         * [[Dedicated Graphics|Troubleshooting#dedicated-graphics]] (`dgpu`)
         * [[Broken Installer|Troubleshooting#broken-installer]] (`installstuck`)
         * [[Installation Locations|Troubleshooting#installation-locations]] (`installpaths`)
-    * [[Replays|Troubleshooting#replays]] (`ttr`/`import`)
+    * *[[Replays|Troubleshooting#replays]]* (`ttr`/`import`)
         * [[Online Custom Room Replays|Troubleshooting#online-custom-room-replays]]
-    * [[Mobile Support|Troubleshooting#mobile-support]] (`mobile`)
+    * *[[Mobile Support|Troubleshooting#mobile-support]]* (`mobile`)
 
 # Contributing
 Well, I didn't just make this open source because I *absolutely had* to. I'm accepting contributions from you, the reader, if you have good ideas or the good writing to make them happen for me. Contributing's a piece of cake, even if you don't have a Github account.

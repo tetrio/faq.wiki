@@ -45,13 +45,13 @@ https://user-images.githubusercontent.com/64891705/153129140-d0398a14-c584-4226-
 
 ### Installation Locations
 If you use TETR.IO Desktop, then you will find all installed files in the following folders: Use `Windows+R` and paste the following paths into the **r**un dialog that opens
-* `%localappdata%\\Programs\\tetrio-desktop`
+* `%localappdata%\Programs\tetrio-desktop`
 (The `.exe`cutable and `Resources` folder is found here)
-* `%localappdata%\\tetrio-desktop-updater`
+* `%localappdata%\tetrio-desktop-updater`
 (Contains a single `.exe`cutable, which is a copy of the original TETR.IO Desktop installer you installed your current version of TETR.IO Desktop with. Run this file to clear any modifications you may have on the game)
-* `%appdata%\\TETR.IO`
+* `%appdata%\TETR.IO`
 (Contains one empty folder: "logs")
-* `%appdata%\\tetrio-desktop`
+* `%appdata%\tetrio-desktop`
 (Contains Electron related browser files. Two such examples: `Cache` and `Local Storage`)
 
 # Replays

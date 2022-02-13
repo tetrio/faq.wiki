@@ -3,7 +3,7 @@ Welcome to some of TETR.IO's Frequently Asked Questions! First pioneered with th
 # Other Resources
 Of course, this FAQ cannot hope to answer every question on its own(although we do accept contributions, read on), so if something in here doesn't answer your question, check these other resources I, ZaptorZap, frequently link to:
 * [Tenchi's TETR.IO STATS' FAQ](https://tetrio.team2xh.net/?t=faq)
-* [The official TETR.IO Discord](https://l.tetr.io/discord)'s "bbEngine" bot and its [related FAQ thread](https://discord.com/channels/673303546107658242/898101282009657364)(of which I cite most of my writing from)
+* [The official TETR.IO Discord](https://l.tetr.io/discord)'s "bb" bot and its [related FAQ thread](https://discord.com/channels/673303546107658242/898101282009657364)(of which I cite most of my writing from)
 
 And some other more general resources I'll link to even in this FAQ later on:
 * [The Tetris Wiki](https://tetris.wiki/), particularly its articles on [TETR.IO](https://tetris.wiki/TETR.IO) or [TETR.IO Badges](https://tetris.wiki/TETR.IO_Badges)
@@ -11,7 +11,7 @@ And some other more general resources I'll link to even in this FAQ later on:
 * [The Hard Drop Wiki](https://harddrop.com/) beats out these two with mass alone, but mass comes at a quality cut. 
 
 # Table of Contents
-Please feel free to **expand all** pages to the right, or take a look at this extended table of contents below to get around. If you're already used to the legacy bbEngine shorthands, I've included them in this list to get you reacquainted:
+Please feel free to **expand all** pages to the right, or take a look at this extended table of contents below to get around. If you're already used to the legacy bb shorthands, I've included them in this list to get you reacquainted:
 * **[[Mechanics]]**
     * *[[TETRA LEAGUE|Mechanics#tetra-league]]*
         * [[Rating Deviation|Mechanics#rating-deviation]] (`rd`)

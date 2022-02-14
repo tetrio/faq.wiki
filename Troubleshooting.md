@@ -33,9 +33,9 @@ Are you using a laptop and getting poor performance with TETR.IO Desktop or brow
 
 ![](https://cdn.discordapp.com/attachments/673305614318960671/851893786707230720/unknown.png)
 
-* If you use TETR.IO Desktop, then you will find the executable in `%localappdata%\\Programs\\tetrio-desktop\\resources`
-* If you use Chrome, you may find it in `%programfiles%\\Google\\Chrome\\Application\\chrome.exe`, `%programfiles(x86)%\\Google\\Chrome\\Application\\chrome.exe`, or `%localappdata%\\Google\\Chrome\\Application\\chrome.exe`
-* And, if you're a Firefox kinda guy, then you will find Firefox's executable in `%programfiles(x86)%\\Mozilla Firefox\\` or `%programfiles%\\Mozilla Firefox\\`, depending on which architecture (32 or 64 bits respectively) your computer currently has installed
+* If you use TETR.IO Desktop, then you will find the executable in `%localappdata%\Programs\tetrio-desktop\resources`
+* If you use Chrome, you may find it in `%programfiles%\Google\Chrome\Application\chrome.exe`, `%programfiles(x86)%\Google\Chrome\Application\chrome.exe`, or `%localappdata%\Google\Chrome\Application\chrome.exe`
+* And, if you're a Firefox kinda guy, then you will find Firefox's executable in `%programfiles(x86)%\Mozilla Firefox\` or `%programfiles%\Mozilla Firefox\`, depending on which architecture (32 or 64 bits respectively) your computer currently has installed
 
 ### Broken Installer
 Is your TETR.IO Desktop installation getting stuck? Here's a workaround:

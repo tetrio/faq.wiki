@@ -71,7 +71,7 @@ To view a locally saved replay, simply drag and drop the file from your file man
 * for solo custom game setting presets, use the `.ttp` file extension
 * for TETR.IO config exports, use the `.ttc` file extension.
 
-<img width="1075" height="549" src="https://user-images.githubusercontent.com/64891705/154011440-96a40b8c-e9e6-41ee-958d-87ee4af01a4c.gif">
+<img width="806" height="411" src="https://user-images.githubusercontent.com/64891705/154011440-96a40b8c-e9e6-41ee-958d-87ee4af01a4c.gif">
 <img align="right" width="340" height="213" src="https://user-images.githubusercontent.com/64891705/154011502-f5d7fd12-13c0-4107-be51-0fa6f760f499.gif">
 
 If you load a `.ttrm` file, simply click on the individual rounds to watch that round's replay.

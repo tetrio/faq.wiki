@@ -25,7 +25,7 @@ Shortly before beginning a 40 LINES or BLITZ run, you're presented with a couple
 #### PRO MODE
 This toggle is much more noticable and useful in 40L. The "extra info" shown and arranged are as follows:
 
-![image](https://user-images.githubusercontent.com/64891705/154122591-76b13039-9cc4-4d8e-b9ce-84ae4d34ada1.png)
+<img width="579" height="494" src="https://user-images.githubusercontent.com/64891705/154122591-76b13039-9cc4-4d8e-b9ce-84ae4d34ada1.png">
 
 1. The amount of *remaining lines* on the board right here. Not shown if playing BLITZ.
 2. The total amount of game inputs you've used, as well as inputs per piece.

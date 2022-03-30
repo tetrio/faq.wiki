@@ -42,7 +42,7 @@ Please feel free to **expand all** pages to the right, or take a look at this ex
         * [[Reporting a TETR.IO User|Personalization#reporting-a-tetrio-user]] (`report`)
             * [[Appealing an ingame ban/Getting "support"|Personalization#appealing-an-ingame-bangetting-support]] (`support`)
         * [[Tiers of Supporter|Personalization#tiers-of-supporter]] (`supporter`)
-        * [[Who gets verified?|Personalization#who-gets-verified]] (`verification`)
+        * [[Who gets verified?|Personalization#who-gets-verified]] (`verified`)
     * *[[Custom Assets|Personalization#custom-assets]]*
         * [[Built-in Backgrounds|Personalization#built-in-backgrounds]] (`custombg`)
             * [[Troubleshooting|Personalization#troubleshooting]]

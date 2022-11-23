@@ -1,6 +1,6 @@
 The TETR.IO community, like any community, has several "inside phrases" other new users may not be informed of. The list that follows is likely incomplete, but it covers the most common terms you might not otherwise understand.
 *Also see:*
-* [Tenchi's Glossary of most anagrams](https://tetrio.team2xh.net/?t=faq#glossary)
+* [Tenchi's Glossary of most abbreviations](https://tetrio.team2xh.net/?t=faq#glossary)
 * [The Tetris Wiki's universal, if not self-consiously dated, glossary](https://tetris.wiki/Glossary)
 * [The Tetris Wiki on TETR.IO Trivia](https://tetris.wiki/TETR.IO#Trivia)
 * [The Hard Drop Wiki's glossary](https://harddrop.com/wiki/Glossary)

@@ -55,10 +55,9 @@ If you use TETR.IO Desktop, then you will find all installed files in the follow
 * `%appdata%\tetrio-desktop`
 (Contains Electron related browser files. Two such examples: `Cache` and `Local Storage`)
 
+<img align="right" width="450" height="651" src="https://user-images.githubusercontent.com/64891705/205749974-47bf412f-92e5-415f-8ad4-b8efa57d994a.png">
+
 ### Unable to launch on macOS
-
-<img align="right" width="500" height="723" src="https://user-images.githubusercontent.com/64891705/205749974-47bf412f-92e5-415f-8ad4-b8efa57d994a.png">
-
 When trying to install TETR.IO Desktop on macOS, you may run into a message stating that the "developer cannot be verified", preventing you from launching the game entirely. As long as you've downloaded TETR.IO Desktop from a reputable source (i.e. the official download page at https://tetr.io/about/desktop), you can freely disregard this warning - simply **right-click** or **control-click** the TETR.IO application, and you will be greeted with a prompt as shown to the right.
 
 Click **Open** on this prompt. From now on, you will be able to launch TETR.IO Desktop normally without any further issues!

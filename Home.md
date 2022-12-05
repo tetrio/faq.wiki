@@ -89,6 +89,7 @@ Please feel free to **expand all** pages to the right, or take a look at this ex
         * [[Dedicated Graphics|Troubleshooting#dedicated-graphics]] (`dgpu`)
         * [[Broken Installer|Troubleshooting#broken-installer]] (`installstuck`)
         * [[Installation Locations|Troubleshooting#installation-locations]] (`installpaths`)
+        * [[Unable to launch on macOS|Troubleshooting#unable-to-launch-on-macos]] (`machelp`)
     * *[[Replays|Troubleshooting#replays]]* (`replays`)
         * [[Online Custom Room Replays|Troubleshooting#online-custom-room-replays]] (`ttrm`)
     * *[[Mobile Support|Troubleshooting#mobile-support]]* (`mobile`)

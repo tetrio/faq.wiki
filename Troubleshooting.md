@@ -55,6 +55,16 @@ If you use TETR.IO Desktop, then you will find all installed files in the follow
 * `%appdata%\tetrio-desktop`
 (Contains Electron related browser files. Two such examples: `Cache` and `Local Storage`)
 
+### Unable to launch on macOS
+
+When trying to install TETR.IO Desktop on macOS, you may run into a message stating that the "developer cannot be verified", preventing you from launching the game entirely. As long as you've downloaded TETR.IO Desktop from a reputable source (i.e. the official download page at https://tetr.io/about/desktop), you can freely disregard this warning - simply **right-click** or **control-click** the TETR.IO application, and you will be greeted with a prompt as shown below.
+
+<img src="https://user-images.githubusercontent.com/4703499/205746805-92f98156-a3ab-4e57-aacc-f7c99b05f278.png" width="400"/>
+
+Click **Open** on this prompt. From now on, you will be able to launch TETR.IO Desktop normally without any further issues!
+
+Still running into trouble? Visit `System Preferences > Security & Privacy > General` (macOS 12 and below) or `System Settings > Privacy & Security` (macOS 13), then click **Open Anyway** when prompted.
+
 # Replays
 Loading replays is super easy, if not slightly obscure. It's asked so often I made this dedicated section to it, so don't fret if you're about to go "that's so simple!"
 *(also see)*

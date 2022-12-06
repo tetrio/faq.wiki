@@ -118,7 +118,7 @@ As well as these resources, here's some more specific advice: note that `/set` p
 Here are some otherwise hard to categorize mechanics. They're often misunderstood or not understood at all.
 
 ## Fire
-The "fire bar" effect triggers when you build up enough "fire points" to cause it. You can accumulate fire points by clearing a large spike, keeping a large back to back chain up, or, by koing people (koing people is the most effective way to build fire points.). You also steal fire points from the people you've ko'd; you can see how filled your ko'd user's fire bar was by looking at the little percentage sign next to their name. This whole system is entirely cosmetic, and can be disabled from the settings.
+The "fire bar" effect triggers when you build up enough "fire points" to cause it. You can accumulate fire points by clearing a large spike, keeping a large back to back chain up, or, by KOing people (KOing people is the most effective way to build fire points.). You also steal fire points from the people you've KO'd; you can see how filled your KO'd user's fire bar was by looking at the little percentage sign next to their name. This whole system is entirely cosmetic, and can be disabled from the settings.
 
 ## Character System
 First revealed in mid-November 2020 and developed since, the prototyped "Character System" is planned to be TETR.IO's "Beta" feature.
